@@ -1,6 +1,6 @@
 Creating a content pack for Teh's Core Mod is a relatively simple process. First, create a folder for your content pack in the "Mods" folder. Your folder's name should start with `[TCM]` to make it easier for players to recognize that it is a content pack (though this is not necessary). Inside of that folder, you will first want to create a manifest for your mod.
 
-## Creating the Manifest
+## Creating the manifest
 
 _**Note:** The information here is provided for convenience, but may not be accurate. Visit [the SMAPI manifest wiki page](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Manifest) for the official documentation._
 
