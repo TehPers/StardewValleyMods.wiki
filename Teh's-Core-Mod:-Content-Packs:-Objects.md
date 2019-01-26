@@ -1,5 +1,3 @@
-# Objects
-
 Simple objects can be added to the content pack by adding an "Objects" entry to your content file. The "Objects" entry is a dictionary containing the ID for your item as the key, and the details about it as the value:
 
 ```json
