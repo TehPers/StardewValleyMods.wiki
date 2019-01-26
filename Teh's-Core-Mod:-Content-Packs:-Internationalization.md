@@ -1,4 +1,4 @@
-Content packs require an `i18n` folder in the root of the content pack in order to find names and descriptions for custom items, and perform custom translations. The rules for the `i18n` folder are the same as the rules for a SMAPI mod's `i18n` folder. You can view the details on the folder structure [here](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Translation#i18n_folder).
+Content packs require an `i18n` folder in the root of the content pack in order to find names and descriptions for custom items and perform custom translations. The rules for the `i18n` folder are the same as the rules for a SMAPI mod's `i18n` folder. You can view the details on the folder structure [here](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Translation#i18n_folder).
 
 ## Common translation keys
 
