@@ -1,6 +1,6 @@
-# Common Properties
-
 Custom items defined in the content pack will have some properties that are shared between them. These properties should always be taken into consideration when creating a custom item.
+
+## Properties
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
