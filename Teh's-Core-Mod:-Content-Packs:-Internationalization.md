@@ -4,5 +4,5 @@ Content packs require an `i18n` folder in the root of the content pack in order 
 
 Translation Key | Available Tokens | Description
 --- | --- | ---
-item.**\<item key>** | _None_ | The name of an item. <item key> corresponds to the item's key in the content pack where it's defined (for example `"candy"`).
-item.**\<item key>**.description | _None_ | The description of an item. <item key> corresponds to the item's key in the content pack where it's defined (for example `"candy"`).
+item.**\<item key>** | _None_ | The name of an item. **\<item key>** corresponds to the item's key in the content pack where it's defined (for example `"candy"`).
+item.**\<item key>**.description | _None_ | The description of an item. **\<item key>** corresponds to the item's key in the content pack where it's defined (for example `"candy"`).
