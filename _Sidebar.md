@@ -1,4 +1,4 @@
-- Teh's Core Mod [WIP]
+# Teh's Core Mod [WIP]
    - [Content Packs](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs)
       - [Include](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Include)
       - [Common Properties](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Common-Properties)
@@ -6,4 +6,4 @@
       - [Weapons](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Weapons)
       - [Internationalization](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Internationalization)
 
-- Teh's Fishing Overhaul [WIP]
+# Teh's Fishing Overhaul [WIP]
