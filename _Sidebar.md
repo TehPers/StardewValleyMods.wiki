@@ -11,7 +11,7 @@ _Work in progress_
    - [Weapons](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Weapons)
 - [Internationalization](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Internationalization)
 
-## API
+### API
 
 
 
