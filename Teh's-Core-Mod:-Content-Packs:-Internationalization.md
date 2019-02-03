@@ -6,3 +6,5 @@ Translation Key | Available Tokens | Description
 --- | --- | ---
 item.**\<item key>** | _None_ | The name of an item. **\<item key>** corresponds to the item's key in the content file where it's defined (for example `"candy"`).
 item.**\<item key>**.description | _None_ | The description of an item. **\<item key>** corresponds to the item's key in the content file where it's defined (for example `"candy"`).
+recipe.**\<recipe name>** | _None_ | The name of a recipe. **\<recipe name>** corresponds to the recipe's name in the content file where it's defined (for example `"Transmute Candy -> Diamond"`).
+item.**\<recipe name>**.description | _None_ | The description of a recipe. **\<recipe name>** corresponds to the recipe's name in the content file where it's defined (for example `"Transmute Candy -> Diamond"`).
