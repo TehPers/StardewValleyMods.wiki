@@ -6,9 +6,9 @@ _Work in progress_
 
 - [Include](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Include)
 - Items
-   - [Common Properties](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Common-Properties)
-   - [Objects](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Objects)
-   - [Weapons](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Weapons)
+   - [Common Properties](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Items:-Common-Properties)
+   - [Objects](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Items:-Objects)
+   - [Weapons](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Items:-Weapons)
 - [Internationalization](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Internationalization)
 
 ### API
