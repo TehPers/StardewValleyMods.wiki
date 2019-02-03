@@ -34,7 +34,7 @@ Each ingredient and result has one of these two formats:
 | ---- | ---- | ----------- |
 | ID | integer | The ID of the item. |
 | Quantity | integer | The quantity of the item. |
-| Type | string | The type of the item: `"object"`, `"bigCraftable"`, `"weapon"`, or `"hat"`. |
+| Type | string | The type of the item: `"object"`, `"bigCraftable"`, `"weapon"`, or `"hat"` |
 
 #### Mod items
 
