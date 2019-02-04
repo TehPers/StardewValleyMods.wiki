@@ -1,7 +1,5 @@
 ## Teh's Core Mod
 
-_Work in progress_
-
 ### [Content Packs](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs)
 
 - [Include](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs:-Include)
