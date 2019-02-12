@@ -21,6 +21,7 @@ By adding a "Recipes" section to the content file, new recipes can be created:
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | Name | string | _(Optional)_ The name of the recipe. Your localization files will be used if possible. If not specified, the name of the first result will be used instead. |
+| IsCrafting | boolean | _(Optional)_ Whether this recipe is a cooking recipe. Default is false |
 | Ingredients | part[] | The ingredients required to make this recipe. |
 | Results | part[] | The items created by this recipe. (You may specify multiple results) |
 
