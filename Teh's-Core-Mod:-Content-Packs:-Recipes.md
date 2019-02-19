@@ -1,3 +1,5 @@
+_**Note:** This may change before the initial release of TCM._
+
 By adding a "Recipes" section to the content file, new recipes can be created:
 
 ```json
