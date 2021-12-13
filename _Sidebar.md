@@ -1,4 +1,4 @@
-## Teh's Core Mod
+## Teh's Core Mod (deprecated)
 
 ### [Content Packs](https://github.com/TehPers/StardewValleyMods/wiki/Teh's-Core-Mod:-Content-Packs)
 
